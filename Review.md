@@ -3,8 +3,9 @@
 * The Rating is based on the scale of 1 to 5.
 * The review chance of a user for that particular book is one time.
 # FRONT-END
-  * The front end of feature will have rating option and description box and submit button.
-  * The flow for the review option will be from Book page to other web page i.e., review page (or) in the same Book page.
+  * The front end of feature will have rating option and description box and submit button if the user hasn't reviewed 
+    yet.
+  * If the user completed his review then there will be his review.
 # BACK-END
   * The route will be review route.
   * When the review button is pressed in book page then it will be routed to this route. 
